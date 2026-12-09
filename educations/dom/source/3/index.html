@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selecting Elements</title>
+
+    <style>
+        textarea {
+            width: 100%;
+            height: 200px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Nodes -->
+    <!-- <p dir="rtl">
+        <b>هرچیزی که در بین تگ body قرار داشته باشد، در باکس زیر نمایش داده می‌شود:</b>
+    </p>
+    <textarea id="Result"></textarea> -->
+
+    <!-- <div id="MyDiv"></div>
+    <p id="MyP"></p>
+    <h2 id="MyH2"></h2> -->
+
+    <!-- <p id="MyP">iairan.ir/neuromorphic</p> -->
+
+    <script>
+        // var Result = document.getElementById("Result");
+        // Result.innerHTML = document.body.innerHTML;
+
+        // var Result = document.getElementById("Result");
+        // Result.innerHTML = document.documentElement.innerHTML;
+    </script>
+
+    <!-- <script>
+        var a = document.getElementById("MyDiv");
+        var b = document.getElementById("MyP");
+        var c = document.getElementById("MyH2");
+
+        document.write( "نام گره اول : " + a.nodeName );
+        document.write("<br><br>");
+        document.write( "نام گره دوم : " + b.nodeName );
+        document.write("<br><br>");
+        document.write( "نام گره سوم : " + c.nodeName );
+    </script> -->
+
+    <script>
+        // var MyTag = document.getElementById("MyP");
+
+        // document.write( "نام گره : " + MyTag.nodeName );
+        // document.write("<br><br>");
+        // document.write( "مقدار گره : " + MyTag.childNodes[0].nodeValue );
+
+        // var MyTag = document.getElementById("MyP");
+
+        // document.write( "Node Name : " + MyTag.nodeName );
+        // document.write("<br><br>");
+        // document.write( "Node Type : " + MyTag.nodeType );
+
+        document.write( "Node Name : " + document.nodeName );
+        document.write("<br><br>");
+        document.write( "Node Type : " + document.nodeType );
+    </script>
+
+</body>
+</html>
